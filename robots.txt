@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://oliverliu1962-hash.github.io/drone-simulator/sitemap.xml
